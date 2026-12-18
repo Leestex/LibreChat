@@ -96,7 +96,7 @@ export function DeleteConversationDialog({
       <div id="delete-conversation-description" className="w-full truncate">
         <Trans
           i18nKey="com_ui_delete_confirm_strong"
-          values={{ title }}
+          values={{ item: title }}
           components={{ strong: <strong /> }}
         />
       </div>
